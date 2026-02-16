@@ -9,5 +9,13 @@
     <h1>
         Bienvenido a la página de Janneth
     </h1>
+
+
+    <br>
+    <br>
+
+    <a href="/acercade.php"> ir acerca de </a>
+
+
 </body>
 </html>
